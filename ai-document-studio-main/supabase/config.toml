@@ -1,0 +1,7 @@
+project_id = "oxvzyfysqnwzvbahjjmo"
+
+[functions.generate-document]
+verify_jwt = false
+
+[functions.edit-section]
+verify_jwt = false
